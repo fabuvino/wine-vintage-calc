@@ -13,3 +13,4 @@ Supported wine types include Cabernet Sauvignon, Merlot, Pinot Noir, Chardonnay,
 This calculator assumes proper storage conditions including consistent cool temperature, humidity control, and darkness. Wines stored poorly will age faster and unpredictably. The profiles represent typical commercial wines, not exceptional vintages or premier cru bottlings which may age longer.
 
 Perfect for wine collectors managing their cellar, gift recipients wondering when to open a special bottle, or anyone curious about whether that old wine in the back of the closet is still good. Takes the guesswork out of aging wine.
+# v2
